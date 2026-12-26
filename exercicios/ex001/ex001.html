@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio JS</title>
+    <style>
+        body {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: black;
+        }
+
+        div.container {
+            display: grid;
+            grid-template: repeat(3, 100px) / repeat(3, auto);
+            gap: 10px;
+        }
+
+        div.item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(61, 61, 61);
+            background-color: rgb(187, 84, 0);
+            grid-area: 1 / 1 / 1 / -1;
+        }
+
+        div.item2 {
+            /* display: flex;
+            align-items: center;
+            justify-content: center; */
+            color: rgb(211, 211, 211);
+            background-color: rgb(80, 80, 80);
+            grid-area: 3 / 1 / 3 / 1;            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">
+            <h1>Olá, Mundo!</h1>
+        </div>
+        <div class="item2">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nam vitae earum facilis, aliquam neque exercitationem optio impedit quasi voluptatibus. In repudiandae quis maiores voluptatem tenetur quidem voluptate? Exercitationem, debitis molestiae!</p>
+        </div>
+    </div>
+    <script>
+        window.alert('Minha primeira mensagem!')
+        window.confirm('Está gostando de JS?')
+        window.prompt('Qual é seu nome: ')
+    </script>
+</body>
+</html>
